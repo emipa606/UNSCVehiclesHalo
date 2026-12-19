@@ -10,14 +10,54 @@
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>Shashlichnik.srtsexpanded</packageId>
-      <displayName>SRTS Expanded (continued)</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2938738526</steamWorkshopUrl>
-    </li>
   </modDependencies>
+  <modDependenciesByVersion>
+    <v1.2>
+      <li>
+        <packageId>Shashlichnik.srtsexpanded</packageId>
+        <displayName>SRTS Expanded (continued)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2938738526</steamWorkshopUrl>
+      </li>
+    </v1.2>
+    <v1.3>
+      <li>
+        <packageId>Shashlichnik.srtsexpanded</packageId>
+        <displayName>SRTS Expanded (continued)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2938738526</steamWorkshopUrl>
+      </li>
+    </v1.3>
+    <v1.4>
+      <li>
+        <packageId>Shashlichnik.srtsexpanded</packageId>
+        <displayName>SRTS Expanded (Unofficial 1.7 Update)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3858577621</steamWorkshopUrl>
+      </li>
+    </v1.4>
+    <v1.5>
+      <li>
+        <packageId>Shashlichnik.srtsexpanded</packageId>
+        <displayName>SRTS Expanded (Unofficial 1.7 Update)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3858577621</steamWorkshopUrl>
+      </li>
+    </v1.5>
+    <v1.6>
+      <li>
+        <packageId>Shashlichnik.srtsexpanded</packageId>
+        <displayName>SRTS Expanded (Unofficial 1.7 Update)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3858577621</steamWorkshopUrl>
+      </li>
+    </v1.6>
+    <v1.7>
+      <li>
+        <packageId>Shashlichnik.srtsexpanded</packageId>
+        <displayName>SRTS Expanded (Unofficial 1.7 Update)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3858577621</steamWorkshopUrl>
+      </li>
+    </v1.7>
+  </modDependenciesByVersion>
   <loadAfter>
     <li>Shashlichnik.srtsexpanded</li>
   </loadAfter>
@@ -128,5 +168,5 @@ Thank you for reading all of that and please report bugs down below also leave a
 [/list] 
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3041208214][img]https://img.shields.io/github/v/release/emipa606/UNSCVehiclesHalo?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | bungie era</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.1</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>
